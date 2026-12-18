@@ -1,25 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#07080B">
-    <meta name="description" content="RASBARBER: classic haircut, modern styling, and grooming with attention to every detail.">
-    <title>RASBARBER | Your Style. Your Confidence.</title>
-
-    <!-- Menandai JS aktif, supaya animasi scroll tidak menyembunyikan konten kalau JS gagal -->
-    <script>document.documentElement.classList.add('js');</script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="barber.css">
-    <link rel="icon" href="icon.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RASBARBER V3 — Demo Website Barbershop | Portofolio RASWEB</title>
+<meta name="description" content="RASBARBER adalah proyek contoh (demo) website barbershop fiktif untuk portofolio RASWEB. Bukan barbershop asli.">
+<meta name="theme-color" content="#3B2720">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RASBARBER V3 — Demo Website Barbershop">
+<meta property="og:description" content="Proyek contoh (demo) website barbershop fiktif untuk portofolio RASWEB.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1781455793310-8427c96454c7?w=1200&q=80&auto=format&fit=crop">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/barber.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-
-    <!-- Sprite ikon (dipakai ulang lewat <use>) -->
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
         <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.12 8.12L12 12M20 4L8.12 15.88M14.8 14.8L20 20"/></symbol>
         <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></symbol>
         <symbol id="i-comb" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="5" rx="1.5"/><path d="M6 11v7M10 11v7M14 11v7M18 11v7"/></symbol>
@@ -35,389 +37,161 @@
         <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
         <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
     </svg>
+<a class="skip-link" href="#main">Lewati ke konten</a>
+<div class="demo-bar" role="note"><strong>DEMO PORTOFOLIO</strong> <span>Barbershop fiktif — bukan bisnis asli.</span> <a href="#disclaimer">Baca disclaimer</a></div>
+<header class="site-header">
+<nav class="nav container" aria-label="Navigasi utama">
+<a href="#home" class="logo"><img src="assets/logo.svg" alt="" width="42" height="42"><span>RASBARBER</span></a>
+<button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+<ul class="atas" id="nav-menu">
+<li><a href="#home">Home</a></li><li><a href="#about">Tentang</a></li><li><a href="#services">Layanan</a></li><li><a href="#styles">Haircut</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#pricing">Harga</a></li><li><a href="#team">Tim</a></li><li><a href="#faq">FAQ</a></li>
+<li class="nav-cta"><a class="btn btn-gold" href="#contact">Hubungi RASWEB</a></li>
+</ul></nav></header>
+<main id="main">
+<section class="hero home" id="home"><div class="container hero-grid">
+<div class="hero-text">
+<p class="kicker" id="typing-text">Welcome To RASBARBER✂️</p>
+<h1>Your Style. <span>Your Confidence.</span></h1>
+<p class="lead">Demo website barbershop fiktif buatan RASWEB: elegan, hangat, dan nyaman dibuka di ponsel. Jelajahi layanan, hasil potongan rambut, galeri, dan tim contoh.</p>
+<div class="hero-actions"><a class="btn btn-gold btn-lg" href="#styles">Lihat Haircut <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn-ghost btn-lg" href="#contact">Mau Website Seperti Ini?</a></div>
+<p class="hero-hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Konten demo: Senin - Minggu <span>09:00 - 21:00</span></p>
+</div>
+<div class="hero-visual">
+<div class="ph hero-photo-main"><img src="https://images.unsplash.com/photo-1781455793310-8427c96454c7?w=900&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1781455793310-8427c96454c7?w=450&q=75&auto=format&fit=crop 450w, https://images.unsplash.com/photo-1781455793310-8427c96454c7?w=900&q=75&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1781455793310-8427c96454c7?w=1350&q=75&auto=format&fit=crop 1350w" sizes="(max-width:900px) 90vw, 540px" alt="Interior barbershop dengan deretan kursi dan cermin" width="900" height="1125" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></div>
+<div class="ph hero-photo-small"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=500&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=250&q=75&auto=format&fit=crop 250w, https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=500&q=75&auto=format&fit=crop 500w, https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=750&q=75&auto=format&fit=crop 750w" sizes="(max-width:900px) 40vw, 240px" alt="Gunting, clipper, dan sisir di papan slate" width="500" height="500" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>
+</div></div></section>
+<section class="intro"><div class="container intro-grid reveal"><p class="intro-statement">Tampil lebih rapi, percaya diri, dan siap menjalani hari.</p><p class="intro-text">RASBARBER dirancang sebagai contoh bagaimana barbershop menampilkan keahlian dan suasananya secara online: foto yang kuat, layanan yang jelas, dan informasi yang mudah ditemukan. Seluruh isi bersifat demonstrasi.</p></div></section>
 
-    <!-- ================= NAVBAR ================= -->
-    <header class="site-header">
-        <nav class="nav container" aria-label="Main navigation">
-            <a href="#home" class="logo">
-                <img src="foto.jfif" alt="logo rasbarber">
-                <span>RASBARBER</span>
-            </a>
+<section class="section light" id="about"><div class="container split">
+<div class="split-media reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1781768526571-ef9c333279c7?w=800&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1781768526571-ef9c333279c7?w=400&q=75&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1781768526571-ef9c333279c7?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1781768526571-ef9c333279c7?w=1200&q=75&auto=format&fit=crop 1200w" sizes="(max-width:900px) 90vw, 520px" alt="Suasana barbershop klasik dengan pelanggan dan barber" width="800" height="1000" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="ph ph-2"><img src="https://images.unsplash.com/photo-1675599193990-33d71150902b?w=400&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1675599193990-33d71150902b?w=200&q=75&auto=format&fit=crop 200w, https://images.unsplash.com/photo-1675599193990-33d71150902b?w=400&q=75&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1675599193990-33d71150902b?w=600&q=75&auto=format&fit=crop 600w" sizes="(max-width:900px) 40vw, 230px" alt="Dinding bata dan lantai kayu barbershop" width="400" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></div>
+<div class="split-text reveal"><p class="eyebrow">About Us</p><h2>Tentang RASBARBER</h2>
+<p class="muted">RASBARBER adalah barbershop fiktif dengan konsep ruang hangat bernuansa cokelat dan beige: klasik, tenang, dan berkelas. Nama dan kisahnya dibuat khusus sebagai bahan demonstrasi.</p>
+<p class="muted">Pengalaman yang digambarkan: konsultasi singkat, potongan presisi, handuk hangat, dan penataan akhir, semua dalam suasana yang membuat pelanggan betah.</p>
+<ul class="stat-row"><li><strong>6</strong><span>Layanan contoh</span></li><li><strong>10</strong><span>Model rambut</span></li><li><strong>100%</strong><span>Konten demo</span></li></ul></div></div></section>
 
-            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
-                <span></span><span></span><span></span>
-            </button>
+<section class="section" id="services"><div class="container">
+<div class="section-head reveal"><p class="eyebrow">Services</p><h2>Our Services</h2><p>Enam layanan contoh dengan penjelasan yang lebih informatif.</p></div>
+<div class="grid-3" data-stagger>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1759134198561-e2041049419c?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1759134198561-e2041049419c?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1759134198561-e2041049419c?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1759134198561-e2041049419c?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Classic Haircut" width="640" height="427" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="card-body"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg></span><h3>Classic Haircut</h3><p>Potongan klasik yang rapi dan timeless untuk tampilan profesional.</p><ul class="check-list"><li>Konsultasi bentuk wajah</li><li>Gunting &amp; clipper</li><li>Finishing rapi</li></ul></div></article>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1553521041-d168abd31de3?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1553521041-d168abd31de3?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1553521041-d168abd31de3?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1553521041-d168abd31de3?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Modern Haircut" width="640" height="427" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="card-body"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg></span><h3>Modern Haircut</h3><p>Potongan modern yang lebih fresh dan mengikuti tren.</p><ul class="check-list"><li>Fade &amp; texture</li><li>Detail garis rambut</li><li>Saran perawatan</li></ul></div></article>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1621607505833-616916c46a25?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1621607505833-616916c46a25?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1621607505833-616916c46a25?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1621607505833-616916c46a25?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Hair Styling" width="640" height="427" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="card-body"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-comb"/></svg></span><h3>Hair Styling</h3><p>Penataan rambut agar gaya sesuai karakter Anda.</p><ul class="check-list"><li>Pomade, clay, atau wax</li><li>Blow dry</li><li>Tips penataan</li></ul></div></article>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1599011176306-4a96f1516d4d?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1599011176306-4a96f1516d4d?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1599011176306-4a96f1516d4d?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1599011176306-4a96f1516d4d?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Beard Grooming" width="640" height="427" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="card-body"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-beard"/></svg></span><h3>Beard Grooming</h3><p>Perapian dan pembentukan jenggot agar tampak bersih dan terawat.</p><ul class="check-list"><li>Bentuk jenggot</li><li>Trimming detail</li><li>Minyak jenggot</li></ul></div></article>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1524230616393-d6229fcd2eff?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1524230616393-d6229fcd2eff?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1524230616393-d6229fcd2eff?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1524230616393-d6229fcd2eff?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Clean Shave" width="640" height="427" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="card-body"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-blade"/></svg></span><h3>Clean Shave</h3><p>Cukur bersih dengan teknik nyaman dan handuk hangat.</p><ul class="check-list"><li>Handuk hangat</li><li>Pisau cukur bersih</li><li>Aftershave</li></ul></div></article>
+<article class="card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Hair Wash" width="640" height="427" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="card-body"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg></span><h3>Hair Wash</h3><p>Pencucian rambut dan pijat kulit kepala agar segar.</p><ul class="check-list"><li>Shampoo sesuai rambut</li><li>Pijat ringan</li><li>Pengeringan</li></ul></div></article>
+</div></div></section>
 
-            <ul class="atas" id="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li class="nav-cta"><a class="btn btn-blue" href="#contact">Book Appointment</a></li>
-            </ul>
-        </nav>
-    </header>
+<section class="section light" id="styles"><div class="container">
+<div class="section-head reveal"><p class="eyebrow">Haircut Results</p><h2>Haircut Styles</h2><p>Sepuluh model rambut populer. Klik foto untuk memperbesar.</p></div>
+<div class="style-grid" data-stagger>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1635273051937-a0ddef9573b6?w=1600&q=80&auto=format&fit=crop" data-title="Low Fade" data-desc="Pemudaran rendah di sekitar telinga; rapi dan mudah dirawat." aria-label="Perbesar foto: Low Fade"><div class="ph"><img src="https://images.unsplash.com/photo-1635273051937-a0ddef9573b6?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1635273051937-a0ddef9573b6?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1635273051937-a0ddef9573b6?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1635273051937-a0ddef9573b6?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Low Fade (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Low Fade</h3><p>Pemudaran rendah di sekitar telinga; rapi dan mudah dirawat.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1640301133543-41fe25ad6450?w=1600&q=80&auto=format&fit=crop" data-title="Mid Fade" data-desc="Pemudaran setinggi pelipis; seimbang antara tegas dan lembut." aria-label="Perbesar foto: Mid Fade"><div class="ph"><img src="https://images.unsplash.com/photo-1640301133543-41fe25ad6450?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1640301133543-41fe25ad6450?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1640301133543-41fe25ad6450?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1640301133543-41fe25ad6450?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Mid Fade (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Mid Fade</h3><p>Pemudaran setinggi pelipis; seimbang antara tegas dan lembut.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1648221122323-572c13a31663?w=1600&q=80&auto=format&fit=crop" data-title="High Fade" data-desc="Pemudaran tinggi dengan kontras kuat; tampilan bersih dan berani." aria-label="Perbesar foto: High Fade"><div class="ph"><img src="https://images.unsplash.com/photo-1648221122323-572c13a31663?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1648221122323-572c13a31663?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1648221122323-572c13a31663?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1648221122323-572c13a31663?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model High Fade (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>High Fade</h3><p>Pemudaran tinggi dengan kontras kuat; tampilan bersih dan berani.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1735150949874-ec9c9c82b2c4?w=1600&q=80&auto=format&fit=crop" data-title="Taper Fade" data-desc="Pemendekan bertahap di sisi dan tengkuk; klasik dan elegan." aria-label="Perbesar foto: Taper Fade"><div class="ph"><img src="https://images.unsplash.com/photo-1735150949874-ec9c9c82b2c4?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1735150949874-ec9c9c82b2c4?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1735150949874-ec9c9c82b2c4?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1735150949874-ec9c9c82b2c4?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Taper Fade (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Taper Fade</h3><p>Pemendekan bertahap di sisi dan tengkuk; klasik dan elegan.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1705976062088-5433328c2dcd?w=1600&q=80&auto=format&fit=crop" data-title="French Crop" data-desc="Poni pendek lurus dengan sisi pendek; praktis dan modern." aria-label="Perbesar foto: French Crop"><div class="ph"><img src="https://images.unsplash.com/photo-1705976062088-5433328c2dcd?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1705976062088-5433328c2dcd?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1705976062088-5433328c2dcd?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1705976062088-5433328c2dcd?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model French Crop (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>French Crop</h3><p>Poni pendek lurus dengan sisi pendek; praktis dan modern.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=1600&q=80&auto=format&fit=crop" data-title="Textured Crop" data-desc="Bagian atas bertekstur dengan sisi dipendekkan; kesan santai." aria-label="Perbesar foto: Textured Crop"><div class="ph"><img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Textured Crop (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Textured Crop</h3><p>Bagian atas bertekstur dengan sisi dipendekkan; kesan santai.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1593702295094-aea22597af65?w=1600&q=80&auto=format&fit=crop" data-title="Two Block" data-desc="Sisi pendek, bagian atas lebih panjang; gaya kekinian." aria-label="Perbesar foto: Two Block"><div class="ph"><img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1593702295094-aea22597af65?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1593702295094-aea22597af65?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1593702295094-aea22597af65?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Two Block (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Two Block</h3><p>Sisi pendek, bagian atas lebih panjang; gaya kekinian.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=1600&q=80&auto=format&fit=crop" data-title="Pompadour" data-desc="Rambut atas diangkat ke belakang; tampilan klasik bervolume." aria-label="Perbesar foto: Pompadour"><div class="ph"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Pompadour (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Pompadour</h3><p>Rambut atas diangkat ke belakang; tampilan klasik bervolume.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=1600&q=80&auto=format&fit=crop" data-title="Undercut" data-desc="Kontras tegas antara sisi sangat pendek dan atas panjang." aria-label="Perbesar foto: Undercut"><div class="ph"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Undercut (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Undercut</h3><p>Kontras tegas antara sisi sangat pendek dan atas panjang.</p></div></article>
+<article class="style-card reveal"><button type="button" class="style-btn lb-item" data-group="styles" data-full="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600&q=80&auto=format&fit=crop" data-title="Buzz Cut" data-desc="Dicukur merata pendek; minim perawatan dan maskulin." aria-label="Perbesar foto: Buzz Cut"><div class="ph"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=520&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=260&q=75&auto=format&fit=crop 260w, https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=520&q=75&auto=format&fit=crop 520w, https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=780&q=75&auto=format&fit=crop 780w" sizes="(max-width:640px) 50vw, (max-width:1180px) 33vw, 230px" alt="Contoh model Buzz Cut (foto ilustrasi)" width="520" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><div class="style-info"><h3>Buzz Cut</h3><p>Dicukur merata pendek; minim perawatan dan maskulin.</p></div></article>
+</div><p class="note-demo">Foto bersifat ilustrasi dari Unsplash; nama model hanya konten demonstrasi dan bukan klaim hasil kerja barber nyata.</p></div></section>
 
-    <main>
+<section class="section alt" id="gallery"><div class="container">
+<div class="section-head reveal"><p class="eyebrow">Gallery</p><h2>Our Gallery</h2><p>Interior, peralatan, dan suasana barbershop. Gunakan panah keyboard di lightbox.</p></div>
+<div class="gallery-container" data-stagger>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1600&q=80&auto=format&fit=crop" data-title="Kursi kulit hitam dan dinding bata" aria-label="Perbesar foto: Kursi kulit hitam dan dinding bata"><div class="ph"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kursi kulit hitam dan dinding bata" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kursi kulit hitam dan dinding bata</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?w=1600&q=80&auto=format&fit=crop" data-title="Kursi barber hitam perak" aria-label="Perbesar foto: Kursi barber hitam perak"><div class="ph"><img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1621645582931-d1d3e6564943?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1621645582931-d1d3e6564943?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kursi barber hitam perak" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kursi barber hitam perak</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1761064039763-0d9aa5124510?w=1600&q=80&auto=format&fit=crop" data-title="Kursi barber vintage di jendela" aria-label="Perbesar foto: Kursi barber vintage di jendela"><div class="ph"><img src="https://images.unsplash.com/photo-1761064039763-0d9aa5124510?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1761064039763-0d9aa5124510?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1761064039763-0d9aa5124510?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1761064039763-0d9aa5124510?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kursi barber vintage di jendela" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kursi barber vintage di jendela</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1611313151697-d626e818dddf?w=1600&q=80&auto=format&fit=crop" data-title="Kursi barber di ruang putih" aria-label="Perbesar foto: Kursi barber di ruang putih"><div class="ph"><img src="https://images.unsplash.com/photo-1611313151697-d626e818dddf?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1611313151697-d626e818dddf?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1611313151697-d626e818dddf?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1611313151697-d626e818dddf?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kursi barber di ruang putih" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kursi barber di ruang putih</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1778676688264-2a5db8886ab3?w=1600&q=80&auto=format&fit=crop" data-title="Kursi vintage dengan karya seni" aria-label="Perbesar foto: Kursi vintage dengan karya seni"><div class="ph"><img src="https://images.unsplash.com/photo-1778676688264-2a5db8886ab3?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1778676688264-2a5db8886ab3?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1778676688264-2a5db8886ab3?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1778676688264-2a5db8886ab3?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kursi vintage dengan karya seni" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kursi vintage dengan karya seni</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1576168056582-0a851a87ab8e?w=1600&q=80&auto=format&fit=crop" data-title="Kursi kulit cokelat" aria-label="Perbesar foto: Kursi kulit cokelat"><div class="ph"><img src="https://images.unsplash.com/photo-1576168056582-0a851a87ab8e?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1576168056582-0a851a87ab8e?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1576168056582-0a851a87ab8e?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1576168056582-0a851a87ab8e?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kursi kulit cokelat" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kursi kulit cokelat</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1536520002442-39764a41e987?w=1600&q=80&auto=format&fit=crop" data-title="Interior dengan lampu gantung" aria-label="Perbesar foto: Interior dengan lampu gantung"><div class="ph"><img src="https://images.unsplash.com/photo-1536520002442-39764a41e987?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1536520002442-39764a41e987?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1536520002442-39764a41e987?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1536520002442-39764a41e987?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Interior dengan lampu gantung" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Interior dengan lampu gantung</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=1600&q=80&auto=format&fit=crop" data-title="Gunting profesional" aria-label="Perbesar foto: Gunting profesional"><div class="ph"><img src="https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Gunting profesional" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Gunting profesional</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1632072907857-d2cae8f52888?w=1600&q=80&auto=format&fit=crop" data-title="Kuas cukur" aria-label="Perbesar foto: Kuas cukur"><div class="ph"><img src="https://images.unsplash.com/photo-1632072907857-d2cae8f52888?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1632072907857-d2cae8f52888?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1632072907857-d2cae8f52888?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1632072907857-d2cae8f52888?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kuas cukur" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kuas cukur</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1781633388644-e4e325dce06a?w=1600&q=80&auto=format&fit=crop" data-title="Kuas, pisau cukur, dan perlengkapan grooming" aria-label="Perbesar foto: Kuas, pisau cukur, dan perlengkapan grooming"><div class="ph"><img src="https://images.unsplash.com/photo-1781633388644-e4e325dce06a?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1781633388644-e4e325dce06a?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1781633388644-e4e325dce06a?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1781633388644-e4e325dce06a?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Kuas, pisau cukur, dan perlengkapan grooming" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Kuas, pisau cukur, dan perlengkapan grooming</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=1600&q=80&auto=format&fit=crop" data-title="Merapikan jenggot dengan gunting" aria-label="Perbesar foto: Merapikan jenggot dengan gunting"><div class="ph"><img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Merapikan jenggot dengan gunting" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Merapikan jenggot dengan gunting</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1630827020718-3433092696e7?w=1600&q=80&auto=format&fit=crop" data-title="Profil pria berjenggot" aria-label="Perbesar foto: Profil pria berjenggot"><div class="ph"><img src="https://images.unsplash.com/photo-1630827020718-3433092696e7?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1630827020718-3433092696e7?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1630827020718-3433092696e7?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1630827020718-3433092696e7?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Profil pria berjenggot" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Profil pria berjenggot</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1506029214967-eef911357d1b?w=1600&q=80&auto=format&fit=crop" data-title="Mencukur jenggot" aria-label="Perbesar foto: Mencukur jenggot"><div class="ph"><img src="https://images.unsplash.com/photo-1506029214967-eef911357d1b?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1506029214967-eef911357d1b?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1506029214967-eef911357d1b?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1506029214967-eef911357d1b?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Mencukur jenggot" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Mencukur jenggot</figcaption></figure>
+<figure class="gallery-item reveal"><button type="button" class="gallery-btn lb-item" data-group="gallery" data-full="https://images.unsplash.com/photo-1532710093739-9470acff878f?w=1600&q=80&auto=format&fit=crop" data-title="Cukur klasik hitam putih" aria-label="Perbesar foto: Cukur klasik hitam putih"><div class="ph"><img src="https://images.unsplash.com/photo-1532710093739-9470acff878f?w=600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1532710093739-9470acff878f?w=300&q=75&auto=format&fit=crop 300w, https://images.unsplash.com/photo-1532710093739-9470acff878f?w=600&q=75&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1532710093739-9470acff878f?w=900&q=75&auto=format&fit=crop 900w" sizes="(max-width:640px) 50vw, 300px" alt="Cukur klasik hitam putih" width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption aria-hidden="true">Cukur klasik hitam putih</figcaption></figure>
+</div></div></section>
 
-        <!-- ================= HOME / HERO ================= -->
-        <section class="hero home" id="home">
-            <div class="container hero-grid">
+<section class="section light" id="why"><div class="container split split-rev">
+<div class="split-media reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1778909217268-99979b449160?w=800&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1778909217268-99979b449160?w=400&q=75&auto=format&fit=crop 400w, https://images.unsplash.com/photo-1778909217268-99979b449160?w=800&q=75&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1778909217268-99979b449160?w=1200&q=75&auto=format&fit=crop 1200w" sizes="(max-width:900px) 90vw, 520px" alt="Mangkuk sabun cukur, kuas, dan pisau cukur" width="800" height="1000" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></div>
+<div class="split-text reveal"><p class="eyebrow">Why Choose Us</p><h2>Kenapa memilih RASBARBER</h2>
+<ul class="why-list"><li><span class="why-ico"><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg></span><div><h3>Kebersihan terjaga</h3><p>Alat disterilkan dan handuk bersih untuk setiap pelanggan (konten demo).</p></div></li><li><span class="why-ico"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg></span><div><h3>Kenyamanan utama</h3><p>Kursi empuk, suasana tenang, dan pelayanan tanpa terburu-buru.</p></div></li><li><span class="why-ico"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg></span><div><h3>Barber profesional</h3><p>Tim terlatih dengan teknik klasik dan modern.</p></div></li><li><span class="why-ico"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>Tepat waktu</h3><p>Estimasi waktu jelas agar jadwal Anda tidak terganggu.</p></div></li></ul></div></div></section>
 
-                <div class="hero-text">
-                    <!-- Teks diketik oleh barber.js; isi lengkapnya tetap ada di HTML sebagai cadangan -->
-                    <p class="kicker" id="typing-text">Welcome To RASBARBER✂️</p>
+<section class="section" id="pricing"><div class="container">
+<div class="section-head reveal"><p class="eyebrow">Our Pricing</p><h2>Choose Your Style</h2><p>Tiga paket contoh. Pilih salah satu untuk melihat contoh interaksi.</p></div>
+<ul class="price-list" data-stagger>
+<li class="price-row reveal" data-pkg="Classic Cut"><span class="price-no">01</span><div class="price-main"><h3>Classic Cut</h3><ul class="price-includes"><li>Classic Haircut</li><li>Hair Wash</li><li>Pelayanan profesional</li></ul></div><p class="price">Rp35.000</p><button type="button" class="btn btn-ghost pricing-btn" data-package="Classic Cut" aria-pressed="false">Pilih Paket</button></li>
+<li class="price-row popular reveal" data-pkg="Premium Style"><span class="price-no">02</span><div class="price-main"><h3>Premium Style <span class="popular-label">POPULAR</span></h3><ul class="price-includes"><li>Modern Haircut</li><li>Hair Wash</li><li>Hair Styling</li></ul></div><p class="price">Rp50.000</p><button type="button" class="btn btn-gold pricing-btn" data-package="Premium Style" aria-pressed="false">Pilih Paket</button></li>
+<li class="price-row reveal" data-pkg="Ultimate Grooming"><span class="price-no">03</span><div class="price-main"><h3>Ultimate Grooming</h3><ul class="price-includes"><li>Haircut</li><li>Hair Wash &amp; Styling</li><li>Beard Grooming</li></ul></div><p class="price">Rp75.000</p><button type="button" class="btn btn-ghost pricing-btn" data-package="Ultimate Grooming" aria-pressed="false">Pilih Paket</button></li>
+</ul>
+<div class="price-feedback" id="price-feedback" role="status" hidden><p id="price-msg"></p><a class="btn btn-gold" href="#contact" id="price-cta">Konsultasi Website Serupa</a></div>
+<p class="pricing-note">* Harga demonstrasi. Tidak ada pemesanan layanan; pemilihan paket hanya contoh interaksi website.</p></div></section>
 
-                    <h1>Your Style. <span>Your Confidence.</span></h1>
+<section class="section light" id="team"><div class="container">
+<div class="section-head reveal"><p class="eyebrow">Barber Team</p><h2>Kenali tim kami</h2><p>Profil di bawah adalah rekaan untuk demonstrasi.</p></div>
+<div class="team-grid" data-stagger>
+<article class="team-card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1783908688260-0c47404926f3?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1783908688260-0c47404926f3?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1783908688260-0c47404926f3?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1783908688260-0c47404926f3?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Barber sedang bekerja (foto ilustrasi untuk profil Dimas Arya)" width="640" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="team-body"><h3>Dimas Arya</h3><span class="team-role">Head Barber</span><p>Spesialis skin fade dan taper dengan pengalaman 8 tahun (profil fiktif).</p><span class="chip">Profil fiktif</span></div></article>
+<article class="team-card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1657105052497-f996284ffff8?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1657105052497-f996284ffff8?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1657105052497-f996284ffff8?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1657105052497-f996284ffff8?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Barber sedang bekerja (foto ilustrasi untuk profil Raka Pratama)" width="640" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="team-body"><h3>Raka Pratama</h3><span class="team-role">Senior Barber</span><p>Ahli gunting dan tekstur; gemar gaya crop modern (profil fiktif).</p><span class="chip">Profil fiktif</span></div></article>
+<article class="team-card reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=640&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=320&q=75&auto=format&fit=crop 320w, https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=640&q=75&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=960&q=75&auto=format&fit=crop 960w" sizes="(max-width:640px) 100vw, (max-width:900px) 50vw, 380px" alt="Barber sedang bekerja (foto ilustrasi untuk profil Bima Saputra)" width="640" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><div class="team-body"><h3>Bima Saputra</h3><span class="team-role">Style Specialist</span><p>Fokus penataan rambut dan grooming jenggot (profil fiktif).</p><span class="chip">Profil fiktif</span></div></article>
+</div></div></section>
 
-                    <p class="lead">
-                        Rasakan pengalaman grooming yang dirancang untuk membuat Anda tampil lebih rapi,
-                        percaya diri, dan sesuai dengan gaya pribadi. Dengan layanan haircut, styling,
-                        dan grooming yang dikerjakan dengan perhatian pada setiap detail, RASBARBER siap
-                        menjadi tempat pilihan untuk penampilan terbaik Anda.
-                    </p>
+<section class="section" id="testimonials"><div class="container">
+<div class="section-head reveal"><p class="eyebrow">Testimonials</p><h2>Kata pelanggan (fiktif)</h2><p>Seluruh testimoni di bawah adalah rekaan, bukan ulasan pelanggan sungguhan.</p></div>
+<div class="grid-3" data-stagger>
+<figure class="testi-card reveal"><span class="chip chip-gold">Testimoni demo</span><blockquote>“Potongannya rapi dan suasananya nyaman. Barber menjelaskan model yang cocok dengan wajah saya.”</blockquote><figcaption><span class="avatar" aria-hidden="true">A</span><span><strong>Andi P.</strong><br>Pelanggan contoh</span></figcaption></figure>
+<figure class="testi-card reveal"><span class="chip chip-gold">Testimoni demo</span><blockquote>“Cukur dengan handuk hangatnya terasa mewah, tapi harganya tetap masuk akal.”</blockquote><figcaption><span class="avatar" aria-hidden="true">R</span><span><strong>Rafi H.</strong><br>Pelanggan contoh</span></figcaption></figure>
+<figure class="testi-card reveal"><span class="chip chip-gold">Testimoni demo</span><blockquote>“Tempat bersih dan hasil fade-nya konsisten setiap kali datang.”</blockquote><figcaption><span class="avatar" aria-hidden="true">Y</span><span><strong>Yoga S.</strong><br>Pelanggan contoh</span></figcaption></figure>
+</div></div></section>
 
-                    <div class="hero-actions">
-                        <a class="btn btn-blue btn-lg" href="#contact">
-                            Book Appointment
-                            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
-                        </a>
-                        <a class="btn btn-ghost btn-lg" href="#gallery">View Gallery</a>
-                    </div>
+<section class="section light" id="faq"><div class="container narrow">
+<div class="section-head reveal"><p class="eyebrow">FAQ</p><h2>Pertanyaan umum</h2></div>
+<div class="faq-list reveal">
+<div class="faq-item"><h3><button type="button" class="faq-q" id="faq-q0" aria-expanded="false" aria-controls="faq-a0"><span>Apakah RASBARBER barbershop sungguhan?</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3><div class="faq-a" id="faq-a0" role="region" aria-labelledby="faq-q0" hidden><p>Bukan. RASBARBER adalah proyek contoh (demo) untuk portofolio RASWEB. Semua layanan, harga, profil barber, dan testimoni hanya konten demonstrasi.</p></div></div>
+<div class="faq-item"><h3><button type="button" class="faq-q" id="faq-q1" aria-expanded="false" aria-controls="faq-a1"><span>Bisakah saya memesan potong rambut di sini?</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3><div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden><p>Tidak. Tidak ada layanan potong rambut atau pemesanan. Formulir kontak hanya untuk konsultasi pembuatan website.</p></div></div>
+<div class="faq-item"><h3><button type="button" class="faq-q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span>Mengapa ada daftar harga dan paket?</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3><div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden><p>Sebagai contoh bagaimana website bisnis menyajikan harga dengan jelas dan interaktif. Harga bersifat contoh.</p></div></div>
+<div class="faq-item"><h3><button type="button" class="faq-q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span>Foto berasal dari mana?</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3><div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden><p>Foto asli dari Unsplash (Unsplash License). Foto bersifat ilustrasi dan tidak menunjukkan barber atau pelanggan sungguhan.</p></div></div>
+<div class="faq-item"><h3><button type="button" class="faq-q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span>Bisakah website seperti ini dibuat untuk usaha saya?</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3><div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden><p>Bisa. Hubungi RASWEB lewat formulir, WhatsApp, atau media sosial untuk mendiskusikan kebutuhan Anda.</p></div></div>
+<div class="faq-item"><h3><button type="button" class="faq-q" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span>Teknologi apa yang dipakai?</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3><div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden><p>HTML, CSS, dan JavaScript murni tanpa framework, dengan fokus kecepatan, responsivitas, dan aksesibilitas.</p></div></div>
+</div></div></section>
 
-                    <p class="hero-hours">
-                        <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
-                        Monday - Sunday <span>09:00 - 21:00</span>
-                    </p>
-                </div>
+<section class="section" id="contact"><div class="container">
+<div class="section-head reveal"><p class="eyebrow">Contact RASWEB</p><h2>Tertarik punya website seperti ini?</h2><p>RASBARBER hanyalah contoh. Untuk website usaha Anda, hubungi RASWEB.</p></div>
+<div class="contact-container">
+<div class="contact-info reveal"><h3>Mari berdiskusi</h3><p class="contact-intro">Ceritakan usaha dan kebutuhan website Anda. Kami bantu dari konsep hingga online.</p>
+<div class="contact-item"><span class="item-icon"><svg class="icon fill" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><div><h4>WhatsApp</h4><p><a href="https://wa.me/6285759547987?text=Halo%20RASWEB%2C%20saya%20tertarik%20berkonsultasi%20tentang%20pembuatan%20website%20setelah%20melihat%20demo%20RASBARBER." target="_blank" rel="noopener noreferrer">+62 857-5954-7987</a></p></div></div>
+<div class="contact-item"><span class="item-icon"><svg class="icon fill" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><div><h4>Instagram &amp; TikTok</h4><p><a href="https://www.instagram.com/rasyudo_web_developer" target="_blank" rel="noopener noreferrer">@rasyudo_web_developer</a></p></div></div>
+<div class="contact-item"><span class="item-icon"><svg class="icon fill" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><div><h4>GitHub</h4><p><a href="https://github.com/rasyudokw-tech" target="_blank" rel="noopener noreferrer">github.com/rasyudokw-tech</a></p></div></div>
+<div class="contact-actions"><a class="btn btn-gold btn-lg" id="wa-button" href="https://wa.me/6285759547987?text=Halo%20RASWEB%2C%20saya%20tertarik%20berkonsultasi%20tentang%20pembuatan%20website%20setelah%20melihat%20demo%20RASBARBER." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Chat WhatsApp</a></div>
+<ul class="social-row" aria-label="Media sosial RASWEB"><li><a class="social-link" href="https://wa.me/6285759547987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp RASWEB" title="WhatsApp RASWEB"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></li><li><a class="social-link" href="https://www.instagram.com/rasyudo_web_developer" target="_blank" rel="noopener noreferrer" aria-label="Instagram @rasyudo_web_developer" title="Instagram @rasyudo_web_developer"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li><li><a class="social-link" href="https://www.tiktok.com/@rasyudo_web_developer" target="_blank" rel="noopener noreferrer" aria-label="TikTok @rasyudo_web_developer" title="TikTok @rasyudo_web_developer"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li><li><a class="social-link" href="https://github.com/rasyudokw-tech" target="_blank" rel="noopener noreferrer" aria-label="GitHub rasyudokw-tech" title="GitHub rasyudokw-tech"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li></ul></div>
+<form class="contact-form reveal" id="contact-form" novalidate>
+<h3>Konsultasi Pembuatan Website</h3>
+<div class="field"><label for="name">Nama</label><input type="text" id="name" name="name" autocomplete="name" placeholder="Nama Anda" required aria-describedby="err-name"><p class="field-error" id="err-name" hidden></p></div>
+<div class="form-row"><div class="field"><label for="business">Jenis usaha</label><input type="text" id="business" name="business" placeholder="Contoh: barbershop, kafe" required aria-describedby="err-business"><p class="field-error" id="err-business" hidden></p></div>
+<div class="field"><label for="type">Jenis website</label><select id="type" name="type" required aria-describedby="err-type"><option value="">Pilih jenis website</option><option>Company profile</option><option>Landing page</option><option>Portofolio</option><option>Toko online</option><option>Website bisnis lokal</option><option>Lainnya</option></select><p class="field-error" id="err-type" hidden></p></div></div>
+<div class="field"><label for="message">Pesan <span class="optional">(min. 20 karakter)</span></label><textarea id="message" name="message" rows="4" maxlength="600" required placeholder="Ceritakan kebutuhan website Anda..." aria-describedby="err-message count"></textarea><p class="field-error" id="err-message" hidden></p><p class="counter" id="count">0 / 600</p></div>
+<button type="submit" class="btn btn-gold btn-lg btn-block">Kirim via WhatsApp</button>
+<p class="form-note">Tombol ini membuka WhatsApp dengan pesan konsultasi website yang sudah terisi. Pesan baru terkirim setelah Anda menekan kirim di WhatsApp.</p>
+<div class="form-status" id="form-status" role="status" tabindex="-1" hidden><p id="status-text"></p><a class="btn btn-ghost" id="wa-fallback" href="#" target="_blank" rel="noopener noreferrer" hidden>Buka WhatsApp manual</a></div>
+</form></div></div></section>
 
-                <div class="hero-visual">
-                    <div class="hero-photo hero-photo-main">
-                        <img src="barber1.jfif" alt="Barber haircut">
-                    </div>
-                    <div class="hero-photo hero-photo-small">
-                        <img src="barber6.jfif" alt="Premium grooming">
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Intro: teks pembuka lama -->
-        <section class="intro">
-            <div class="container intro-grid reveal">
-                <p class="intro-statement">Tampil lebih rapi, percaya diri, dan siap menjalani hari bersama RASBARBER.</p>
-                <p class="intro-text">
-                    RASBARBER hadir sebagai tempat untuk mendapatkan potongan rambut dan grooming dengan
-                    kualitas terbaik. Kami mengutamakan ketepatan, kenyamanan, dan detail dalam setiap
-                    layanan yang diberikan. Mulai dari classic haircut hingga modern styling, kami siap
-                    membantu menciptakan tampilan yang sesuai dengan gaya dan karakter Anda.
-                </p>
-            </div>
-        </section>
-
-        <!-- ================= SERVICES ================= -->
-        <section class="section service" id="services">
-            <div class="container">
-                <div class="section-head reveal">
-                    <p class="eyebrow">Services</p>
-                    <h2>Our Services</h2>
-                </div>
-
-                <div class="services-container" data-stagger>
-                    <article class="service-card reveal">
-                        <span class="service-no">01</span>
-                        <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg></div>
-                        <h3>Classic Haircut</h3>
-                        <p>Potongan klasik yang rapi dan timeless untuk tampilan yang profesional</p>
-                    </article>
-
-                    <article class="service-card reveal">
-                        <span class="service-no">02</span>
-                        <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg></div>
-                        <h3>Modern Haircut</h3>
-                        <p>Potongan modern dengan gaya yang lebih fresh dan sesuai tren.</p>
-                    </article>
-
-                    <article class="service-card reveal">
-                        <span class="service-no">03</span>
-                        <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-comb"/></svg></div>
-                        <h3>Hair Styling</h3>
-                        <p>Penataan rambut untuk membantu menciptakan gaya yang sesuai dengan karakter Anda.</p>
-                    </article>
-
-                    <article class="service-card reveal">
-                        <span class="service-no">04</span>
-                        <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-beard"/></svg></div>
-                        <h3>Beard Grooming</h3>
-                        <p>Perapian dan pembentukan jenggot untuk tampilan yang lebih bersih dan terawat.</p>
-                    </article>
-
-                    <article class="service-card reveal">
-                        <span class="service-no">05</span>
-                        <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-blade"/></svg></div>
-                        <h3>Clean Shave</h3>
-                        <p>Layanan cukur bersih dengan teknik yang nyaman dan rapi.</p>
-                    </article>
-
-                    <article class="service-card reveal">
-                        <span class="service-no">06</span>
-                        <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg></div>
-                        <h3>Hair Wash</h3>
-                        <p>Perawatan dan pencucian rambut untuk menjaga rambut tetap bersih dan segar.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ================= GALLERY (masonry, foto utuh tanpa crop) ================= -->
-        <section class="section gallery" id="gallery">
-            <div class="container">
-                <div class="section-head reveal">
-                    <p class="eyebrow">Gallery</p>
-                    <h2>Our Gallery</h2>
-                    <p>Explore our latest hairstyles and grooming styles.</p>
-                </div>
-
-                <div class="gallery-container">
-                    <figure class="gallery-item reveal">
-                        <button type="button" class="gallery-btn" aria-label="Enlarge photo: Barber haircut">
-                            <img src="barber1.jfif" alt="Barber haircut" decoding="async">
-                            <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
-                        </button>
-                        <figcaption aria-hidden="true">Barber haircut</figcaption>
-                    </figure>
-
-                    <figure class="gallery-item reveal">
-                        <button type="button" class="gallery-btn" aria-label="Enlarge photo: Modern haircut">
-                            <img src="barber2.jfif" alt="Modern haircut" decoding="async">
-                            <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
-                        </button>
-                        <figcaption aria-hidden="true">Modern haircut</figcaption>
-                    </figure>
-
-                    <figure class="gallery-item reveal">
-                        <button type="button" class="gallery-btn" aria-label="Enlarge photo: Classic haircut">
-                            <img src="barber3.jfif" alt="Classic haircut" decoding="async">
-                            <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
-                        </button>
-                        <figcaption aria-hidden="true">Classic haircut</figcaption>
-                    </figure>
-
-                    <figure class="gallery-item reveal">
-                        <button type="button" class="gallery-btn" aria-label="Enlarge photo: Men's hairstyle">
-                            <img src="barber4.jfif" alt="Men's hairstyle" decoding="async">
-                            <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
-                        </button>
-                        <figcaption aria-hidden="true">Men's hairstyle</figcaption>
-                    </figure>
-
-                    <figure class="gallery-item reveal">
-                        <button type="button" class="gallery-btn" aria-label="Enlarge photo: Barber styling">
-                            <img src="barber5.jfif" alt="Barber styling" decoding="async">
-                            <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
-                        </button>
-                        <figcaption aria-hidden="true">Barber styling</figcaption>
-                    </figure>
-
-                    <figure class="gallery-item reveal">
-                        <button type="button" class="gallery-btn" aria-label="Enlarge photo: Premium grooming">
-                            <img src="barber6.jfif" alt="Premium grooming" decoding="async">
-                            <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
-                        </button>
-                        <figcaption aria-hidden="true">Premium grooming</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </section>
-
-        <!-- ================= PRICING (price list editorial) ================= -->
-        <section class="section pricing" id="pricing">
-            <div class="container">
-                <div class="section-head reveal">
-                    <p class="eyebrow">OUR PRICING</p>
-                    <h2>Choose Your Style</h2>
-                    <p>Professional grooming services designed to match your style and confidence.</p>
-                </div>
-
-                <ul class="price-list" data-stagger>
-
-                    <li class="price-row reveal">
-                        <span class="price-no">01</span>
-                        <div class="price-main">
-                            <h3>Classic Cut</h3>
-                            <ul class="price-includes">
-                                <li>Classic Haircut</li>
-                                <li>Hair Wash</li>
-                                <li>Professional Service</li>
-                            </ul>
-                        </div>
-                        <p class="price">Rp35.000</p>
-                        <a href="#contact" class="btn btn-ghost pricing-btn" data-service="Classic Cut">Book Now</a>
-                    </li>
-
-                    <li class="price-row popular reveal">
-                        <span class="price-no">02</span>
-                        <div class="price-main">
-                            <h3>Premium Style <span class="popular-label">POPULAR</span></h3>
-                            <ul class="price-includes">
-                                <li>Modern Haircut</li>
-                                <li>Hair Wash</li>
-                                <li>Hair Styling</li>
-                            </ul>
-                        </div>
-                        <p class="price">Rp50.000</p>
-                        <a href="#contact" class="btn btn-blue pricing-btn" data-service="Premium Style">Book Now</a>
-                    </li>
-
-                    <li class="price-row reveal">
-                        <span class="price-no">03</span>
-                        <div class="price-main">
-                            <h3>Ultimate Grooming</h3>
-                            <ul class="price-includes">
-                                <li>Haircut</li>
-                                <li>Hair Wash &amp; Styling</li>
-                                <li>Beard Grooming</li>
-                            </ul>
-                        </div>
-                        <p class="price">Rp75.000</p>
-                        <a href="#contact" class="btn btn-ghost pricing-btn" data-service="Ultimate Grooming">Book Now</a>
-                    </li>
-
-                </ul>
-            </div>
-        </section>
-
-        <!-- ================= CONTACT ================= -->
-        <section class="section contact" id="contact">
-            <div class="container">
-                <div class="section-head reveal">
-                    <p class="eyebrow">GET IN TOUCH</p>
-                    <h2>Book Your Next Cut</h2>
-                    <p>Ready for a fresh look? Contact us and let us help you find your style.</p>
-                </div>
-
-                <div class="contact-container">
-
-                    <div class="contact-info reveal">
-                        <h3>Let's Connect</h3>
-                        <p class="contact-intro">
-                            Have questions or want to book an appointment?
-                            Get in touch with RASBARBER.
-                        </p>
-
-                        <div class="contact-item">
-                            <span class="item-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
-                            <div>
-                                <h4>WhatsApp</h4>
-                                <p>Contact us for appointments</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <span class="item-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Visit our barbershop</p>
-                                <p class="placeholder">Address not added yet</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <span class="item-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
-                            <div>
-                                <h4>Opening Hours</h4>
-                                <p>Monday - Sunday</p>
-                                <p>09:00 - 21:00</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <form class="contact-form reveal" id="contact-form">
-                        <h3>Send a Message</h3>
-
-                        <div class="field">
-                            <label for="name">Your Name</label>
-                            <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required>
-                        </div>
-
-                        <div class="field">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" autocomplete="tel" required>
-                        </div>
-
-                        <div class="field">
-                            <label for="service">Choose a Service</label>
-                            <select id="service" name="service" required>
-                                <option value="">Select a service</option>
-                                <option>Classic Cut</option>
-                                <option>Premium Style</option>
-                                <option>Ultimate Grooming</option>
-                            </select>
-                        </div>
-
-                        <div class="field">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
-                        </div>
-
-                        <button type="submit" class="btn btn-blue btn-lg btn-block contact-btn">Send via WhatsApp</button>
-                        <p class="form-note">This opens WhatsApp with your message filled in. It is only sent once you press send there.</p>
-                        <p class="form-status" id="form-status" role="status" hidden></p>
-                    </form>
-
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- ================= FOOTER ================= -->
-    <footer class="site-footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a href="#home" class="logo">
-                    <img src="foto.jfif" alt="logo rasbarber">
-                    <span>RASBARBER</span>
-                </a>
-                <p>Your Style. Your Confidence.</p>
-            </div>
-
-            <nav class="footer-links" aria-label="Footer navigation">
-                <h4>Menu</h4>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#gallery">Gallery</a></li>
-                    <li><a href="#pricing">Pricing</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-
-            <div class="footer-hours">
-                <h4>Opening Hours</h4>
-                <p>Monday - Sunday<br>09:00 - 21:00</p>
-            </div>
-        </div>
-
-        <div class="container footer-bottom">
-            <small>© <span id="year">2026</span> RASBARBER.</small>
-            <a href="#home">Back to top ↑</a>
-        </div>
-    </footer>
-
-    <!-- Lightbox gallery -->
-    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
-        <button type="button" class="lb-close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-        <button type="button" class="lb-nav lb-prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
-        <figure>
-            <img alt="">
-            <figcaption></figcaption>
-        </figure>
-        <button type="button" class="lb-nav lb-next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
-    </dialog>
-
-    <script src="barber.js"></script>
-</body>
-</html>
+<section class="disclaimer" id="disclaimer" aria-labelledby="disc-h"><div class="container"><div class="disc-box"><h2 id="disc-h">Disclaimer</h2><p>Website ini merupakan proyek contoh (demo) untuk portofolio RASWEB, bukan website bisnis atau barbershop asli. Seluruh informasi layanan, harga, profil barber, testimoni, dan hasil potongan rambut hanya digunakan sebagai konten demonstrasi.</p></div></div></section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div class="footer-brand"><a href="#home" class="logo"><img src="assets/logo.svg" alt="" width="42" height="42"><span>RASBARBER</span></a><p>Demo barbershop fiktif oleh RASWEB.</p><ul class="social-row" aria-label="Media sosial RASWEB"><li><a class="social-link" href="https://wa.me/6285759547987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp RASWEB" title="WhatsApp RASWEB"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></li><li><a class="social-link" href="https://www.instagram.com/rasyudo_web_developer" target="_blank" rel="noopener noreferrer" aria-label="Instagram @rasyudo_web_developer" title="Instagram @rasyudo_web_developer"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li><li><a class="social-link" href="https://www.tiktok.com/@rasyudo_web_developer" target="_blank" rel="noopener noreferrer" aria-label="TikTok @rasyudo_web_developer" title="TikTok @rasyudo_web_developer"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li><li><a class="social-link" href="https://github.com/rasyudokw-tech" target="_blank" rel="noopener noreferrer" aria-label="GitHub rasyudokw-tech" title="GitHub rasyudokw-tech"><svg class="social-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li></ul></div>
+<nav class="footer-links" aria-label="Navigasi footer"><h4>Menu</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">Tentang</a></li><li><a href="#services">Layanan</a></li><li><a href="#styles">Haircut</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#pricing">Harga</a></li><li><a href="#contact">Kontak</a></li></ul></nav>
+<div class="footer-info"><h4>Kontak RASWEB</h4><p>WhatsApp +62 857-5954-7987<br>@rasyudo_web_developer</p></div></div>
+<div class="container footer-disc"><p>Website ini merupakan proyek contoh (demo) untuk portofolio RASWEB, bukan website bisnis atau barbershop asli. Seluruh informasi layanan, harga, profil barber, testimoni, dan hasil potongan rambut hanya digunakan sebagai konten demonstrasi.</p></div>
+<div class="container footer-bottom"><small>© <span id="year">2026</span> RASBARBER — proyek contoh RASWEB.</small><a href="#top">Kembali ke atas ↑</a></div>
+<div class="container credits"><details><summary>Kredit foto</summary><p>Seluruh foto dari <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a> (Unsplash License), bersifat ilustrasi. Fotografer: Agustin Fernandez, Ahmad Ebadi, Allef Vinicius, Andrea Donato, Arthur Humeau, Barney Goodman, Caio Coelho, Chaps & Co, César Badilla Miranda, David Trinks, Eugene Chystiakov, František Čaník, Gaman Alice, Gulom Nazarov, Ilia, JJ Shev, Jason Leung, Jerry Wei, Josh Sorenson, Joshua Lawrence, Michael DeMoya, Mitchell Orr, Mr Shave, Nate Johnston, Nathon Oski, Obi, Peter Vimalis, Salah Regouane, Supply, T, Tá Focando, Victor Sirbu, delfina pan. Daftar lengkap di CREDITS.md.</p></details></div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Tampilan foto">
+<button type="button" class="lb-close" aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+<button type="button" class="lb-nav lb-prev" aria-label="Foto sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+<figure><img alt=""><figcaption></figcaption></figure>
+<button type="button" class="lb-nav lb-next" aria-label="Foto berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+</dialog>
+<script src="js/barber.js"></script>
+</body></html>
